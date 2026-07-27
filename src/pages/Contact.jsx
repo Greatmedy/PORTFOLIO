@@ -36,10 +36,10 @@ const Contact = () => {
             <span className="uppercase tracking-widest text-sm font-medium text-green-400">Get In Touch</span>
           </div>
           
-          <h1 className="text-5xl md:text-6xl font-bold mb-4">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
             Let's Create <span className="text-green-400">Something Great</span>
           </h1>
-          <p className="text-gray-400 max-w-2xl mx-auto text-lg">
+          <p className="text-gray-400 max-w-2xl mx-auto text-base sm:text-lg">
             Ready to bring your vision to life? I'm just a message away.
           </p>
         </div>
