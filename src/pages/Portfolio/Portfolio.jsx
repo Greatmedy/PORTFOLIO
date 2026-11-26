@@ -10,6 +10,7 @@ import work5 from '../../assets/work5.png'
 import work6 from '../../assets/work6.png'
 import work7 from '../../assets/work7.png'
 import work8 from '../../assets/work8.png'
+import work9 from '../../assets/work9.png'
 
 export const portfolio = [
   {
@@ -199,7 +200,7 @@ export const portfolio = [
       {
         icon:<FaExternalLinkAlt />,
         title:'View Project: ',
-        desc:'https://',
+        desc:'https://letslearn.com.ng/',
       },
     ],
   },
@@ -227,6 +228,33 @@ export const portfolio = [
         icon:<FaExternalLinkAlt />,
         title:'View Project: ',
         desc:'https://',
+      },
+    ],
+  },
+  {
+    id:9,
+    img: work9,
+    title: 'Apex Football Manager Website',
+    details: [
+      {
+        icon:<FiFileText />,
+        title:'Project: ',
+        desc:'Apex Football Manager',
+      },
+      {
+        icon:<FiUser />,
+        title:'Client: ',
+        desc:'Apex Football Manager - Interactive football management platform providing a comprehensive solution for managing teams, players, and matches.',
+      },
+      {
+        icon:<FaCode />,
+        title:'Language',
+        desc:'React.js, TailwindCSS, MongoDB, Node.js, Express.js',
+      },
+      {
+        icon:<FaExternalLinkAlt />,
+        title:'View Project: ',
+        desc:'https://apexfm.vercel.app/',
       },
     ],
   },
